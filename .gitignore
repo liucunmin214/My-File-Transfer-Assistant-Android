@@ -1,0 +1,14 @@
+# 构建产物
+build/
+dist/
+*.apk
+
+# 签名文件，禁止提交
+*.jks
+*.keystore
+
+# 编辑器
+.idea/
+*.iml
+.gradle/
+local.properties
